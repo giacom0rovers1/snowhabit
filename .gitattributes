@@ -1,0 +1,7 @@
+# This folder is pushed out as a standalone repository (RELEASING.md), and
+# from there Zenodo archives it. The parent repository sends every .nc and
+# .csv to Git LFS, which would carry a pointer file instead of the data across
+# that push. The data of the package are what it reproduces the paper from,
+# so they travel as ordinary blobs.
+data/*.nc -filter -diff -merge -text
+data/*.csv -filter -diff -merge

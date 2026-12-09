@@ -1,0 +1,11 @@
+# The versions the numbers of the README were produced with. Anything
+# reasonably recent should work.
+numpy>=1.24
+pandas>=2.0
+xarray>=2023.1
+scipy>=1.10
+netcdf4>=1.6
+# only to rebuild the tables of the categories from the scattering archives
+# (build_tables.py); snowScatt is installed from its repository (README)
+h5py>=3.8
+statsmodels>=0.14

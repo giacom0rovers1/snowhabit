@@ -1,0 +1,5 @@
+# The root .gitignore excludes every .nc. The data of the package are the
+# exception: Zenodo archives this folder as it stands at a release.
+!data/*.nc
+__pycache__/
+*.pyc

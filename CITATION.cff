@@ -1,0 +1,46 @@
+cff-version: 1.2.0
+title: "snowhabit: frozen hydrometeor categories and the microphysics of the column from a profiling radar and a disdrometer"
+message: "If you use this software, please cite both the software and the paper it comes from."
+type: software
+license: BSD-3-Clause
+version: 1.0.0
+abstract: >-
+  The method of a study of the snowfall at Mario Zucchelli Station,
+  Antarctica, with a K-band Micro Rain Radar and a Parsivel disdrometer:
+  nine categories of frozen hydrometeors built from three scattering
+  archives, the category of each interval from the reflectivity and the
+  sedimentation velocity of the radar at the lowest gate, and the size
+  distribution, the geophysical quantities and the moments at 94 GHz of
+  the column above, with their uncertainty by component.
+keywords:
+  - snowfall
+  - Antarctica
+  - Micro Rain Radar
+  - Parsivel
+  - hydrometeor classification
+  - scattering
+  - ice water content
+  - EarthCARE
+authors:
+  - family-names: Roversi
+    given-names: Giacomo
+    orcid: "https://orcid.org/0000-0002-6560-2307"
+    affiliation: "Ca' Foscari University of Venice, and CNR-ISAC, Rome"
+preferred-citation:
+  type: article
+  title: >-
+    Resolution-matched frozen hydrometeor categories for a single-frequency
+    profiling radar in synergy with a disdrometer
+  status: in-preparation
+  year: 2026
+  authors:
+    - family-names: Roversi
+      given-names: Giacomo
+    - family-names: Bracci
+      given-names: Alessandro
+    - family-names: Sato
+      given-names: Kaori
+    - family-names: Okamoto
+      given-names: Hajime
+    - family-names: Baldini
+      given-names: Luca

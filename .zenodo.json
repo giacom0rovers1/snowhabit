@@ -1,0 +1,122 @@
+{
+  "upload_type": "software",
+  "title": "snowhabit: frozen hydrometeor categories and the microphysics of the column from a profiling radar and a disdrometer",
+  "version": "1.0.0",
+  "language": "eng",
+  "license": "BSD-3-Clause",
+  "access_right": "open",
+  "creators": [
+    {
+      "name": "Roversi, Giacomo",
+      "affiliation": "Ca' Foscari University of Venice, and CNR-ISAC, Rome, Italy",
+      "orcid": "0000-0002-6560-2307"
+    }
+  ],
+  "contributors": [
+    {
+      "name": "Bracci, Alessandro",
+      "affiliation": "CNR-ISAC, Bologna, Italy",
+      "orcid": "0000-0001-7047-6213",
+      "type": "Researcher"
+    },
+    {
+      "name": "Sato, Kaori",
+      "affiliation": "RIAM, Kyushu University, Fukuoka, Japan",
+      "orcid": "0000-0002-9728-2299",
+      "type": "Supervisor"
+    },
+    {
+      "name": "Okamoto, Hajime",
+      "affiliation": "RIAM, Kyushu University, Fukuoka, Japan",
+      "orcid": "0000-0002-4540-1698",
+      "type": "Supervisor"
+    },
+    {
+      "name": "Baldini, Luca",
+      "affiliation": "CNR-ISAC, Rome, Italy",
+      "orcid": "0000-0001-5217-1205",
+      "type": "Supervisor"
+    }
+  ],
+  "keywords": [
+    "snowfall",
+    "Antarctica",
+    "Micro Rain Radar",
+    "Parsivel",
+    "hydrometeor classification",
+    "scattering",
+    "ice water content",
+    "EarthCARE",
+    "Doppler radar",
+    "disdrometer"
+  ],
+  "description": "<p>The method of Roversi et al., <em>Resolution-matched frozen hydrometeor categories for a single-frequency profiling radar in synergy with a disdrometer</em> (in preparation), at Mario Zucchelli Station, Antarctica.</p><ul><li><strong>The categories.</strong> Nine categories of frozen hydrometeors built from the single-scattering archives of Kuo et al. (2016), ARTS (Eriksson et al., 2018) and snowScatt (Ori et al., 2021): for each, the backscattering cross section at 24 and 94 GHz, the mass, the area normal to the fall and the fall speed (Heymsfield and Westbrook, 2010) against the maximum dimension, with the 16th and 84th percentiles of the archive entries.</li><li><strong>The classification.</strong> The category of each 5 min interval from the exponential size distribution of a Parsivel and the reflectivity and sedimentation velocity of a K-band Micro Rain Radar at its lowest gate, the velocity split from the air motion by its statistics in time.</li><li><strong>The column.</strong> At each gate above, the size distribution from the sedimentation velocity and the reflectivity, the ice water content, effective radius, mass-weighted diameter, number concentration and snowfall rate with their uncertainty by component, and the two moments of the radar converted to 94 GHz.</li></ul><p>From the public Parsivel archive and the radar data it carries, the package reproduces the classification of the record of the paper, its snowfall at 105 m by year, and the column product around six EarthCARE overpasses. The radar data ship with the package: the record at the lowest gate at 5 min, and the column at the overpasses at 1 min. The tables of the categories ship as derived data and are rebuilt from the scattering archives, downloaded by the user.</p><p>This is the method rather than the analysis pipeline of the paper: it carries the adopted configuration only, with no figure scripts and no sensitivity tests.</p><p><strong>Acknowledgement.</strong> The package was assembled from the analysis code of the paper with Claude Opus 5.5 (Anthropic), used through Claude Code: it extracted the method from a larger working repository, wrote the command-line scripts and the documentation, and checked the result against the production of the paper. The methods are those of the paper, and the decisions about what to release and the verification of the outcome are the author's.</p>",
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.22923006",
+      "relation": "references",
+      "resource_type": "dataset",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.22922844",
+      "relation": "references",
+      "resource_type": "dataset",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.23087597",
+      "relation": "references",
+      "resource_type": "software",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1175/JAMC-D-15-0130.1",
+      "relation": "references",
+      "resource_type": "publication-article",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5194/essd-10-1301-2018",
+      "relation": "references",
+      "resource_type": "publication-article",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5194/gmd-14-1511-2021",
+      "relation": "references",
+      "resource_type": "publication-article",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1002/qj.4573",
+      "relation": "references",
+      "resource_type": "publication-article",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1175/2010JAS3379.1",
+      "relation": "references",
+      "resource_type": "publication-article",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5194/hess-22-2811-2018",
+      "relation": "references",
+      "resource_type": "publication-article",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1175/JAMC-D-10-05031.1",
+      "relation": "references",
+      "resource_type": "publication-article",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5194/amt-5-2661-2012",
+      "relation": "references",
+      "resource_type": "publication-article",
+      "scheme": "doi"
+    }
+  ]
+}
