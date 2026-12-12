@@ -1,4 +1,4 @@
-"""The microphysics of the column from the MRR and the category (Sect. 7.3 and 8 of the paper).
+"""The microphysics of the column from the MRR and the category (Sect. 5 of the paper).
 
 At each gate the exponential size distribution of the category takes its two
 parameters from the MRR: Lambda from S + w0(b), because the fall speed of the
@@ -9,7 +9,7 @@ N(D) = N0 exp(-Lambda D) weighted by the tables of the category:
     IWC = int m N dD                  Ni = int N dD
     Dm  = M4 / M3                     Reff = M3 / (2 M2)
     Vt  = int v_t N dD / Ni           Dm_melt: mass-weighted melted diameter
-    SR  = 3.6 IWC S                   (Eq. 15)
+    SR  = 3.6 IWC S                   (Eq. 9)
 
 with D in mm, N0 in m-3 mm-1, Lambda in mm-1, IWC in g m-3, Reff in um, Ni
 in m-3 and SR in mm h-1 of water equivalent.
@@ -38,7 +38,7 @@ CONSTANT = CLASSIFY_CONSTANT
 RHO_ICE = 917.0
 QUANTITIES = ("N0", "Lambda", "IWC", "Dm", "Dm_melt", "Reff", "Ni", "Vt")
 
-# ---- the errors (Sect. 7.2 and 8) -------------------------------------------
+# ---- the errors (Sect. 5.2) ---------------------------------------------------
 
 #: Random error of Ze between adjacent gates, and calibration of the MRR, dB.
 SIGMA_ZE_GATE, SIGMA_CAL = 0.33, 1.0

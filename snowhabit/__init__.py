@@ -21,4 +21,4 @@ from . import classify, column, k2w, mrr, parsivel, product, record, tables  # n
 
 __all__ = ["classify", "column", "databases", "k2w", "mrr", "parsivel", "product", "record", "tables"]
 
-__version__ = "1.0.0"
+__version__ = "1.0.1"

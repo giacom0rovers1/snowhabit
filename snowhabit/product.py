@@ -1,4 +1,4 @@
-"""The column product around an EarthCARE overpass (Sect. 8 of the paper).
+"""The column product around an EarthCARE overpass (Sect. 5.2 of the paper).
 
 Every 5 min over t0 +- 6 h, on every gate of the MRR from 105 m to about
 1 km: the category, the split V = S + A + w, the size distribution and the
@@ -28,7 +28,7 @@ HALF = pd.Timedelta(hours=6)
 #: Fewest minutes with Ze of a gate in a 5 min interval.
 MIN_MINUTES = 3
 #: The persistence of the category, min, and its error against the measured
-#: category on the record, dB (Sect. 8: one year left out at a time).
+#: category on the record, dB (Sect. 5.2; one year left out at a time).
 PERSIST = 25
 PERSIST_RMS = {"IWC": 1.6163, "SR": 1.6163}
 #: The climatology: bands of height above the MRR (m), bins of Ze (dBZ) and of
@@ -263,8 +263,8 @@ def attributes(out, t0):
             out[k].attrs["units"] = UNITS[base]
     out["n_min"].attrs["long_name"] = "minutes with Ze in the 5 min interval"
     out["V_slow"].attrs["long_name"] = "conditional mean of V over 25 min, mean of the minutes of the interval"
-    out["Ze_94"].attrs["long_name"] = "Ze converted to 94 GHz with the category (Eq. 18), |K|2 = 0.75"
-    out["V_94"].attrs["long_name"] = "Doppler velocity converted to 94 GHz with the category (Eq. 18)"
+    out["Ze_94"].attrs["long_name"] = "Ze converted to 94 GHz with the category (Eq. 8), |K|2 = 0.75"
+    out["V_94"].attrs["long_name"] = "Doppler velocity converted to 94 GHz with the category (Eq. 8)"
     out["Vt"].attrs["long_name"] = "terminal velocity weighted by number"
     out["Dm"].attrs["long_name"] = "fourth over third moment of N(D) in maximum dimension"
     out["Dm_melt"].attrs["long_name"] = "mass-weighted mean diameter of the melted particle"
@@ -298,4 +298,4 @@ def attributes(out, t0):
     out["height"].attrs.update(units="m", long_name="height of the range gate above the MRR, 20 m a.s.l.")
     out.attrs.update(title="Snowfall in the column above Mario Zucchelli Station around an EarthCARE overpass",
                      overpass_time=str(t0), license="CC BY 4.0",
-                     method="category at 105 m; V = S + A + w; Lambda from S + w0(b), N0 from Ze; 94 GHz by Eq. 18")
+                     method="category at 105 m; V = S + A + w; Lambda from S + w0(b), N0 from Ze; 94 GHz by Eq. 8")

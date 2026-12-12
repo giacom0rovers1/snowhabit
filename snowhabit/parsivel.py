@@ -29,7 +29,7 @@ FILES = Path(__file__).resolve().parent.parent / "data" / "parsivel_files.csv"
 #: Height of the Parsivel, m a.s.l., for the density of the air in the
 #: rain speed of Atlas et al. (1973) (Peters et al., 2005).
 HEIGHT = 20.0
-#: Length and width of the laser sheet, mm (Eq. 2).
+#: Length and width of the laser sheet, mm (Eq. 1).
 LASER_L, LASER_W = 180.0, 30.0
 #: Duration of an interval of the archive, s.
 INTERVAL = 300.0
@@ -74,7 +74,7 @@ def read_month(path):
 
 
 def size_distribution(ds):
-    """The measured N(D) (m-3 mm-1, Eq. 3) and the counts per diameter class."""
+    """The measured N(D) (m-3 mm-1, Eq. 1) and the counts per diameter class."""
     D, dD = ds.diameters, ds.diameters_width
     area = 1e-6 * LASER_L * LASER_W - (1e-6 * LASER_L * D + 1e-6 * LASER_W * D - 1e-6 * D ** 2)
     psvd = (1.0 / INTERVAL) * (1.0 / (area * dD)) * (1.0 / (ds.velocities * ds.velocities_width)) \

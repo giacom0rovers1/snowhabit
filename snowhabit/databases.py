@@ -1,4 +1,4 @@
-"""The tables of the categories, rebuilt from the scattering archives (Sect. 3 and 4 of the paper).
+"""The tables of the categories, rebuilt from the scattering archives (Sect. 3 of the paper).
 
 Three public archives, downloaded by the user (README):
 
@@ -13,7 +13,7 @@ Three public archives, downloaded by the user (README):
 Every entry of an archive is one size of one geometry. Each entry is given
 its cross section at the frequency of each band, its mass, the area it
 presents to the flow and its fall speed (Heymsfield and Westbrook, 2010),
-and is assigned to a category by the rules of Sect. 4.2. The table is then
+and is assigned to a category by the rules of Sect. 3.3. The table is then
 the median per bin of D, smoothed with a LOESS (:func:`table`).
 
 References: Kuo et al. (2016), J. Appl. Meteor. Climatol.,
@@ -37,7 +37,7 @@ from .tables import CATEGORIES, D_BINS, D_CENTRES, FREQUENCY, QUANTITIES
 RHO_ICE = 917.0                  # kg m-3
 C_LIGHT = 2.99792458e8           # m s-1
 
-# ---- the categories (Sect. 4.2 and Table 2) ----------------------------------
+# ---- the categories (Sect. 3.3 and Table 2) ----------------------------------
 
 #: Effective densities that divide the three density categories, kg m-3.
 RHO_LOW, RHO_HIGH = 30.0, 100.0
@@ -48,7 +48,7 @@ AGG_DMIN = NEEDLE_DMIN = GRAUPEL_DMIN = 1.0
 #: Upper limit of the pristine column of Kuo, mm.
 COLUMN_DMAX = 4.0
 #: Fewest sizes a geometry needs for its score in the split of planar and
-#: cluster (Eq. 6); every geometry of the archive has more.
+#: cluster (Sect. 3.3); every geometry of the archive has more.
 SPLIT_MIN_SIZES = 4
 
 #: The pristine crystals of Kuo by habit (Kuo et al., 2016, Table 1, and the
@@ -75,7 +75,7 @@ ARTS_ROSETTES = {"5bulletRosette", "6BulletRosette", "Flat3BulletRosette",
 ARTS_GRAUPEL = {"SphericalGraupel", "IconGraupel", "GemGraupel", "GemHail",
                 "IconHail"}
 
-# ---- the archives (Sect. 3) ---------------------------------------------------
+# ---- the archives (Sect. 3.1) -------------------------------------------------
 
 #: Frequencies read from ARTS (GHz) and its temperature (K).
 ARTS_FREQUENCIES = (24.0, 35.6, 94.1)
@@ -150,7 +150,7 @@ def read_kuo(path):
 
 
 def kuo_area(d):
-    """Area normal to the fall (m2) of the entries of Kuo (Sect. 3).
+    """Area normal to the fall (m2) of the entries of Kuo (Sect. 3.1).
 
     The archived area is the projection along the intermediate axis. A
     pristine dendrite or plate falls flat and is one layer of ice, so its
@@ -178,7 +178,7 @@ def _loess(D, y):
 
 def _split_planar(kuo24):
     """planar and cluster: the dendrites and plates of Kuo split by fall speed
-    (Eq. 6). Each geometry is scored by the median over its sizes of
+    (Sect. 3.3). Each geometry is scored by the median over its sizes of
     log10(v_t / v_ref), v_ref the LOESS median of the population, and the
     entry-weighted median of the scores is the cut. Returns {shape_id: category}."""
     d = kuo24[kuo24.habit.isin(["dendrite", "plate"])].copy()
@@ -215,7 +215,7 @@ def kuo(folder):
 
     The cross sections are carried from the frequency of the archive to that
     of each band with the local power law of each entry, fitted on the two
-    tabulated frequencies adjacent to the band (Sect. 3).
+    tabulated frequencies adjacent to the band (Sect. 3.1).
     """
     df = pd.concat([read_kuo(Path(folder) / f) for f in KUO_FILES.values()],
                    ignore_index=True)
@@ -226,7 +226,7 @@ def kuo(folder):
     split = _split_planar(df[df.nominal == 24])
     planar = df.category == "planar"
     df.loc[planar, "category"] = df.loc[planar, "shape_id"].map(split)
-    # the five aggregates of needles lie within the spread of planar (Sect. 4.2)
+    # the five aggregates of needles lie within the spread of planar (Sect. 3.3)
     df = df[df.category.notna() & ~((df.category == "needle_mono") & df.aggregated)].copy()
 
     f = df.groupby("nominal").freq_Hz.first()
@@ -346,7 +346,7 @@ def _by_density(rho):
 
 
 def entries(kuo_folder, arts_folder, graupel_extra=None):
-    """Every entry that enters a category, in both bands (Sect. 4.2).
+    """Every entry that enters a category, in both bands (Sect. 3.3).
 
     `graupel_extra` holds the aggregates of snowScatt at M = 0.82, by default
     those of :func:`snowscatt`, with the columns `D_mm`, `sigma_b`, `mass`,

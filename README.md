@@ -1,9 +1,9 @@
 # snowhabit
 
 What is falling, and how much of it, in the column above a Micro Rain
-Radar? The method of Roversi et al., *Resolution-matched frozen hydrometeor
-categories for a single-frequency profiling radar in synergy with a
-disdrometer* (in preparation), at Mario Zucchelli Station, Antarctica.
+Radar? The method of Roversi et al., *A categorisation of ice particles
+resolvable by a Micro Rain Radar and disdrometer pair* (in preparation), at
+Mario Zucchelli Station, Antarctica.
 
 From the public archive of the Parsivel and the radar data it carries, the
 package reproduces the classification of the record of the paper, its
@@ -72,13 +72,13 @@ The data:
 `classify_record.py` gives the classification of the paper interval by
 interval: 19 652 intervals, of which 51.7 % `cluster`, 24.2 % `planar` and
 9.8 % `density_mid` (Sect. 6.1), the offset at its fixed point 0.342, 0.441
-and 0.470 m/s against the 0.34, 0.44 and 0.47 adopted (Sect. 5.3), and the
-columns of the product and of the Parsivel of Table 7, 379 and 333 mm over
+and 0.470 m/s against the 0.34, 0.44 and 0.47 adopted (Sect. 4.2), and the
+columns of the product and of the Parsivel of Table 4, 379 and 333 mm over
 the record.
 
-`column_overpasses.py` gives the product of Sect. 8 around the six
+`column_overpasses.py` gives the product of Sect. 5.2 around the six
 overpasses, with the reflectivity and the Doppler velocity converted to
-94 GHz (Eq. 18) at every gate.
+94 GHz (Eq. 8) at every gate.
 
 ## The scattering archives
 

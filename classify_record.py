@@ -1,4 +1,4 @@
-"""The category of every 5 min interval of the record, Sect. 5, 6 and 8 of the paper.
+"""The category of every 5 min interval of the record, Sect. 4 and 6 of the paper.
 
     python classify_record.py path/to/parsivel [--verify] [--out record.csv]
 
@@ -7,7 +7,7 @@ data/parsivel_files.csv, in any layout. The MRR at 105 m is the record of the
 package, data/mzs_mrr105_5min.nc. The script fits the size distribution of
 every interval in which both instruments measure, picks the category with
 the offset w0 of the paper, and prints the share of each category, the fixed
-point of w0 on the record and the snowfall at 105 m by year (Table 7, without
+point of w0 on the record and the snowfall at 105 m by year (Table 4, without
 the column of ERA5). With --out it writes the intervals as CSV.
 """
 

@@ -1,4 +1,4 @@
-"""The Doppler velocity of the MRR split into sedimentation and air motion (Sect. 5.2 of the paper).
+"""The Doppler velocity of the MRR split into sedimentation and air motion (Sect. 4.1.2 of the paper).
 
 The mean Doppler velocity V (positive downward, corrected for the tilt of
 the beam) is the fall speed of the particles plus the vertical air motion.
@@ -26,14 +26,14 @@ import numpy as np
 import pandas as pd
 import xarray as xr
 
-#: Width of the window of <V>, min, and the reflectivity class, dB (Sect. 5.2).
+#: Width of the window of <V>, min, and the reflectivity class, dB (Sect. 4.1.2).
 WINDOW = 25
 DZE = 1.5
 #: Fewest minutes of the window for <V>, and the longest gap a window spans, min.
 WINDOW_MIN_MINUTES = 5
 MAX_GAP = 8
 #: Floor of the sedimentation velocity, m s-1: the slowest fall of the snow
-#: at the station in calm air (Sect. 5.2).
+#: at the station in calm air (Sect. 4.1.2 and Appendix A).
 S_MIN = 0.5
 #: Fewest minutes of a 5 min interval for its mean.
 INTERVAL_MIN_MINUTES = 3

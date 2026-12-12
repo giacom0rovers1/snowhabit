@@ -1,13 +1,13 @@
-"""The record of the station: the category of every 5 min interval and the snowfall at 105 m (Sect. 5, 6 and 8).
+"""The record of the station: the category of every 5 min interval and the snowfall at 105 m (Sect. 4 and 6).
 
 The intervals are those in which both the MRR at 105 m and the Parsivel
 measure. For each one the record keeps the exponential fit of the Parsivel,
 the MRR, the category, and two snowfall rates at 105 m:
 
 * the product, SR = 3.6 IWC S, with the IWC of the fit and the mass of the
-  category (Eq. 15);
+  category (Eq. 9);
 * the flux the Parsivel counts, with the mass of the category and no fall
-  speed (Eq. 19).
+  speed (Eq. 10).
 """
 
 from pathlib import Path

@@ -1,4 +1,4 @@
-"""The tables of the categories rebuilt from the scattering archives, Sect. 3 and 4 of the paper.
+"""The tables of the categories rebuilt from the scattering archives, Sect. 3 of the paper.
 
     python build_tables.py path/to/kuo path/to/arts [--out categories.csv]
 

@@ -1,4 +1,4 @@
-"""The tables of the nine snow categories (Sect. 4 of the paper).
+"""The tables of the nine snow categories (Sect. 3.3 of the paper).
 
 For each category the table gives, against the maximum dimension D, the
 backscattering cross section at 24.2 and 94.1 GHz, the mass, the area the
@@ -29,7 +29,7 @@ import pandas as pd
 CATEGORIES = ("density_low", "density_mid", "density_high", "rosette",
               "needle_mono", "planar", "cluster", "column", "graupel")
 
-#: The frequency each band is carried to, Hz (Sect. 3). The MRR transmits
+#: The frequency each band is carried to, Hz (Sect. 3.1). The MRR transmits
 #: near 24.2 GHz and the CPR at 94.05 GHz: below 0.1 GHz the cross sections
 #: are the same to the precision of the archives.
 FREQUENCY = {"K": 24.2e9, "W": 94.1e9}

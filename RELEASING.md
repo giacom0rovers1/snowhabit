@@ -26,7 +26,7 @@ the releases.
 
 The GitHub *About* field, capped at 350 characters:
 
-> Frozen hydrometeor categories from three scattering archives, the category
+> Ice particle categories from three scattering archives, the category
 > of each interval from a K-band Micro Rain Radar and a Parsivel, and the
 > size distribution, ice water content, snowfall rate and 94 GHz moments of
 > the column above, with their uncertainty, at Mario Zucchelli Station,

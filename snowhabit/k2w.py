@@ -1,4 +1,4 @@
-"""The two moments of the MRR converted to 94 GHz with the category (Eq. 18 of the paper).
+"""The two moments of the MRR converted to 94 GHz with the category (Eq. 8 of the paper).
 
     Ze_94 = Ze + Z_k^94(Lambda) - Z_k(Lambda),
     V_94  = V + V_k^94(Lambda) - V_k(Lambda),
@@ -9,7 +9,7 @@ backscatter of the category at 24 GHz, Z_k^94 and V_k^94 the same at
 (:func:`snowhabit.column.retrieve`). The difference of reflectivities does
 not depend on N0. The moments are converted, not the spectrum bin by bin: a
 symmetric broadening by the air changes neither the power nor the mean
-velocity of a spectrum (Sect. 7.3). V keeps the air motion, which the CPR
+velocity of a spectrum (Sect. 5.1). V keeps the air motion, which the CPR
 measures too.
 
 The reflectivity at 94 GHz is written with |K|^2 = 0.75 at 94.05 GHz, as in

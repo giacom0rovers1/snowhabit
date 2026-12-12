@@ -1,8 +1,8 @@
-"""The category of each 5 min interval (Sect. 5 of the paper).
+"""The category of each 5 min interval (Sect. 4 of the paper).
 
 Each category k predicts, from the exponential fit of the Parsivel, a
-reflectivity Z_k and an MDV V_k at 24 GHz (Eq. 7). The interval takes the
-category that minimises the mean of two z-scores (Eq. 14),
+reflectivity Z_k and an MDV V_k at 24 GHz (Eqs. 4 and 6). The interval takes the
+category that minimises the mean of two z-scores (Eq. 7),
 
     score_k = ( |Z_k - Z_MRR| / sigma_Z + |V_k - w0(b) - S| / sigma_v ) / 2,
 
@@ -11,7 +11,7 @@ and w0(b) the offset between the fall speeds of the categories and S, one
 value per band b of reflectivity, at the fixed point of the classifier. The
 scales are set a priori, from the calibration of the MRR, its Doppler bin
 and the spread of the categories. A memory of 25 min with a margin of 1 dB
-then keeps the category from changing on noise (Sect. 5.3).
+then keeps the category from changing on noise (Sect. 4.2).
 """
 
 import numpy as np
@@ -22,9 +22,9 @@ from .tables import CATEGORIES, curve
 #: Wavelength and |K|^2 the reflectivity of the MRR is written with (IMProToo).
 WAVELENGTH = 299792458.0 / 24.15e9
 K2 = 0.92
-#: Prefactor of Eq. (4) for sigma_b in m2, N in m-3 mm-1 and dD in mm.
+#: Prefactor of Eq. (3) for sigma_b in m2, N in m-3 mm-1 and dD in mm.
 CONSTANT = 1e18 * WAVELENGTH ** 4 / (np.pi ** 5 * K2)
-#: Diameter grid of the integrals of Eq. (7), the window of the fit, mm.
+#: Diameter grid of the integrals of Eqs. (4) and (6), the window of the fit, mm.
 D_GRID = np.arange(0.5, 6.0 + 1e-9, 0.05)
 DD = 0.05
 #: Share of the integral of D^6 N(D) a category has to cover to compete.
@@ -34,7 +34,7 @@ MIN_COVERED = 0.5
 SIGMA_CAL = 1.0
 SIGMA_BIN = 0.1894
 #: The offset w0 per band of reflectivity (below 0, 0 to 10, above 10 dBZ),
-#: m s-1, at the fixed point of the record (Sect. 5.3; :func:`fixed_point`).
+#: m s-1, at the fixed point of the record (Sect. 4.2; :func:`fixed_point`).
 W0_EDGES = (0.0, 10.0)
 W0 = (0.34, 0.44, 0.47)
 #: The memory: intervals on each side, margin (dB), longest gap (min).

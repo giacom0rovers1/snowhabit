@@ -1,0 +1,9 @@
+# Changes
+
+## 1.0.1
+
+* Minor updates of the references to the paper and of its title.
+
+## 1.0.0
+
+First release.
