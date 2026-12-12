@@ -1,4 +1,4 @@
-"""The column product around an EarthCARE overpass (Sect. 5.2 of the paper).
+"""The microphysical product around an EarthCARE overpass (Sect. 5.2 of the paper).
 
 Every 5 min over t0 +- 6 h, on every gate of the MRR from 105 m to about
 1 km: the category, the split V = S + A + w, the size distribution and the

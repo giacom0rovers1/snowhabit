@@ -1,13 +1,13 @@
 # snowhabit
 
-What is falling, and how much of it, in the column above a Micro Rain
+What is falling, and how much of it, in the atmospheric column above a Micro Rain
 Radar? The method of Roversi et al., *A categorisation of ice particles
 resolvable by a Micro Rain Radar and disdrometer pair* (in preparation), at
 Mario Zucchelli Station, Antarctica.
 
 From the public archive of the Parsivel and the radar data it carries, the
 package reproduces the classification of the record of the paper, its
-snowfall at 105 m by year, and the column product around six EarthCARE
+snowfall at 105 m by year, and the microphysical product around six EarthCARE
 overpasses.
 
 ## Run it
@@ -28,7 +28,7 @@ which the MRR and the Parsivel both measure, picks the category of each, and
 prints the share of each category, the offset w0 at its fixed point and the
 snowfall at 105 m by year, in about a minute and a half.
 `column_overpasses.py` classifies the record in the same way and then builds
-the column product around each overpass, one NetCDF per overpass, in about
+the microphysical product around each overpass, one NetCDF per overpass, in about
 three minutes. Both take `--verify` to check the files against their
 checksums.
 
@@ -47,7 +47,7 @@ checksums.
 * `snowhabit.column`: at each gate, the size distribution, the geophysical
   quantities and their uncertainty by component.
 * `snowhabit.k2w`: the two moments of the MRR converted to 94 GHz.
-* `snowhabit.product`: the column product around an overpass.
+* `snowhabit.product`: the microphysical product around an overpass.
 
 The data:
 

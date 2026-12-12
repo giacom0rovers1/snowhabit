@@ -13,7 +13,7 @@ The method of Roversi et al. (in preparation) at Mario Zucchelli Station:
 * :mod:`snowhabit.column` retrieves the size distribution and the
   geophysical quantities at each gate, with their uncertainty;
 * :mod:`snowhabit.k2w` converts the two moments of the MRR to 94 GHz;
-* :mod:`snowhabit.product` builds the column product around an overpass.
+* :mod:`snowhabit.product` builds the microphysical product around an overpass.
 """
 
 # snowhabit.databases is left out of the imports: it needs the archives
@@ -21,4 +21,4 @@ from . import classify, column, k2w, mrr, parsivel, product, record, tables  # n
 
 __all__ = ["classify", "column", "databases", "k2w", "mrr", "parsivel", "product", "record", "tables"]
 
-__version__ = "1.0.1"
+__version__ = "1.0.2"

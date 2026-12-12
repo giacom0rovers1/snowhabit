@@ -1,9 +1,9 @@
 cff-version: 1.2.0
-title: "snowhabit: ice particle categories and the microphysics of the column from a profiling radar and a disdrometer"
+title: "snowhabit: ice particle categories and the microphysics of the atmospheric column from a profiling radar and a disdrometer"
 message: "If you use this software, please cite both the software and the paper it comes from."
 type: software
 license: BSD-3-Clause
-version: 1.0.1
+version: 1.0.2
 abstract: >-
   The method of a study of the snowfall at Mario Zucchelli Station,
   Antarctica, with a K-band Micro Rain Radar and a Parsivel disdrometer:
@@ -11,7 +11,7 @@ abstract: >-
   archives, the category of each interval from the reflectivity and the
   sedimentation velocity of the radar at the lowest gate, and the size
   distribution, the geophysical quantities and the moments at 94 GHz of
-  the column above, with their uncertainty by component.
+  the atmospheric column above, with their uncertainty by component.
 keywords:
   - snowfall
   - Antarctica

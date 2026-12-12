@@ -1,4 +1,4 @@
-"""The column product around the six EarthCARE overpasses of the paper, Sect. 5.2.
+"""The microphysical product around the six EarthCARE overpasses of the paper, Sect. 5.2.
 
     python column_overpasses.py path/to/parsivel OUT [--verify]
 
